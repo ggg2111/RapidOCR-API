@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="751" height="1112" viewBox="0 0 751 1112">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="44,17 139,17 139,45 44,45" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="44" y="13" font-family="Arial, sans-serif" font-size="16" fill="#111827">1. RESUM (0.99)</text>
+<polygon points="65,94 148,94 148,133 65,133" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="65" y="90" font-family="Arial, sans-serif" font-size="16" fill="#111827">2. 库宝 (1.00)</text>
+<polygon points="39,139 251,139 251,157 39,157" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="39" y="135" font-family="Arial, sans-serif" font-size="16" fill="#111827">3. 求职意向：市场销售相关工作岗位 (0.99)</text>
+<polygon points="36,169 190,172 190,195 36,192" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="36" y="165" font-family="Arial, sans-serif" font-size="16" fill="#111827">4. 生日：1989.05.07 (0.99)</text>
+<polygon points="283,174 413,174 413,191 283,191" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="283" y="170" font-family="Arial, sans-serif" font-size="16" fill="#111827">5. 现居：江苏南通市 (1.00)</text>
+<polygon points="53,204 215,207 215,228 53,224" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="53" y="200" font-family="Arial, sans-serif" font-size="16" fill="#111827">6. 电话：88888888888 (1.00)</text>
+<polygon points="227,205 245,205 245,221 227,221" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="227" y="201" font-family="Arial, sans-serif" font-size="16" fill="#111827">7. ? (0.73)</text>
+<polygon points="293,205 434,207 434,228 293,225" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="293" y="201" font-family="Arial, sans-serif" font-size="16" fill="#111827">8. 邮箱：888@qq.com (1.00)</text>
+<polygon points="37,260 155,263 155,286 37,283" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="37" y="256" font-family="Arial, sans-serif" font-size="16" fill="#111827">9. 教育背景 (1.00)</text>
+<polygon points="63,305 173,305 173,322 63,322" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="63" y="301" font-family="Arial, sans-serif" font-size="16" fill="#111827">10. 2012.09-2016.6 (1.00)</text>
+<polygon points="316,303 416,303 416,323 316,323" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="316" y="299" font-family="Arial, sans-serif" font-size="16" fill="#111827">11. 西南石油大学 (1.00)</text>
+<polygon points="558,303 681,303 681,323 558,323" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="558" y="299" font-family="Arial, sans-serif" font-size="16" fill="#111827">12. 物流管理（本科） (0.98)</text>
+<polygon points="63,342 590,342 590,361 63,361" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="63" y="338" font-family="Arial, sans-serif" font-size="16" fill="#111827">13. 主修课程：石油及天然气运输概要，新能源开发，管道运输案例分析，中国能源地理 (1.00)</text>
+<polygon points="64,368 589,368 589,384 64,384" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="64" y="364" font-family="Arial, sans-serif" font-size="16" fill="#111827">14. 在校活动：参与新疆阿克苏石油勘探计划，参与西南石油大学西亚能源清洁化项目等 (1.00)</text>
+<polygon points="62,444 154,444 154,464 62,464" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="62" y="440" font-family="Arial, sans-serif" font-size="16" fill="#111827">15. 工作经历 (0.99)</text>
+<polygon points="63,485 181,485 181,502 63,502" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="63" y="481" font-family="Arial, sans-serif" font-size="16" fill="#111827">16. 2014.05-2015.05 (1.00)</text>
+<polygon points="325,485 503,485 503,502 325,502" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="325" y="481" font-family="Arial, sans-serif" font-size="16" fill="#111827">17. 约克逊能源科技有限公司 (1.00)</text>
+<polygon points="622,484 706,484 706,504 622,504" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="622" y="480" font-family="Arial, sans-serif" font-size="16" fill="#111827">18. 销售实习生 (1.00)</text>
+<polygon points="64,526 125,526 125,540 64,540" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="64" y="522" font-family="Arial, sans-serif" font-size="16" fill="#111827">19. 工作描述： (0.88)</text>
+<polygon points="91,549 565,549 565,565 91,565" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="91" y="545" font-family="Arial, sans-serif" font-size="16" fill="#111827">20. 拥有一定的能源专业相关知识，能够更好地完成公司产品的推广与销售工作； (1.00)</text>
+<polygon points="92,573 552,573 552,589 92,589" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="92" y="569" font-family="Arial, sans-serif" font-size="16" fill="#111827">21. 在职期间完成能源销售订单50余单，开拓渠道3家，维系稳定客户12家； (1.00)</text>
+<polygon points="92,597 481,597 481,614 92,614" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="92" y="593" font-family="Arial, sans-serif" font-size="16" fill="#111827">22. 锻炼了销售的商务沟通能力，能够从营销的角度规划销售方案。 (1.00)</text>
+<polygon points="63,645 176,645 176,661 63,661" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="63" y="641" font-family="Arial, sans-serif" font-size="16" fill="#111827">23. 2015.11-2016.04 (1.00)</text>
+<polygon points="320,644 470,644 470,661 320,661" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="320" y="640" font-family="Arial, sans-serif" font-size="16" fill="#111827">24. 金山WPS稻壳儿平台 (0.99)</text>
+<polygon points="607,643 691,643 691,663 607,663" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="607" y="639" font-family="Arial, sans-serif" font-size="16" fill="#111827">25. 原创设计师 (1.00)</text>
+<polygon points="63,682 126,682 126,699 63,699" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="63" y="678" font-family="Arial, sans-serif" font-size="16" fill="#111827">26. 工作描述： (0.99)</text>
+<polygon points="90,705 578,705 578,725 90,725" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="90" y="701" font-family="Arial, sans-serif" font-size="16" fill="#111827">27. 担任WPS稻壳儿平台原创设计师，完成简历、PPT、表格等多方面的文档创作； (1.00)</text>
+<polygon points="91,731 579,731 579,747 91,747" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="91" y="727" font-family="Arial, sans-serif" font-size="16" fill="#111827">28. 通过对平台网站的深入研究，对网站运营，单品开发，搜索优化有一定的心得； (0.99)</text>
+<polygon points="90,754 638,754 638,773 90,773" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="90" y="750" font-family="Arial, sans-serif" font-size="16" fill="#111827">29. 通过这一段工作，对网站运营有一定的心得，对互联网有一定认识，能够有效完成推广。 (1.00)</text>
+<polygon points="43,823 155,823 155,843 43,843" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="43" y="819" font-family="Arial, sans-serif" font-size="16" fill="#111827">30. 技能证书 (1.00)</text>
+<polygon points="63,870 241,870 241,887 63,887" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="63" y="866" font-family="Arial, sans-serif" font-size="16" fill="#111827">31. 语言技能：英语CET6、粤语 (0.99)</text>
+<polygon points="62,891 497,894 497,914 62,912" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="62" y="887" font-family="Arial, sans-serif" font-size="16" fill="#111827">32. 专业技能：熟悉Web、iOS和Android开发，精通数据库、C++及Java (1.00)</text>
+<polygon points="63,919 405,919 405,936 63,936" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="63" y="915" font-family="Arial, sans-serif" font-size="16" fill="#111827">33. 办公技能：熟练使用Office办公软件、AxureRP、Visio (0.99)</text>
+<polygon points="66,984 154,984 154,1005 66,1005" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="66" y="980" font-family="Arial, sans-serif" font-size="16" fill="#111827">34. 自我评价 (1.00)</text>
+<polygon points="63,1025 731,1025 731,1044 63,1044" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="63" y="1021" font-family="Arial, sans-serif" font-size="16" fill="#111827">35. 工作积极认真，细心负责，熟练运用办公自动化软件，善于在工作中提出问题、发现问题、解决问题，有较 (1.00)</text>
+<polygon points="62,1049 716,1049 716,1068 62,1068" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="62" y="1045" font-family="Arial, sans-serif" font-size="16" fill="#111827">36. 强的分析能力；勤奋好学，踏实肯干，动手能力强，认真负责，有很强的社会责任感；坚毅不拔，吃苦耐 (0.98)</text>
+<polygon points="62,1073 241,1074 241,1092 62,1091" fill="none" stroke="#ff3b30" stroke-width="3"/>
+<text x="62" y="1069" font-family="Arial, sans-serif" font-size="16" fill="#111827">37. 劳，喜欢和勇于迎接新挑战。 (1.00)</text>
+</svg>

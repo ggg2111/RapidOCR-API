@@ -1,0 +1,869 @@
+{
+  "text": "RESUM\n库宝\n求职意向：市场销售相关工作岗位\n生日：1989.05.07\n现居：江苏南通市\n电话：88888888888\n?\n邮箱：888@qq.com\n教育背景\n2012.09-2016.6\n西南石油大学\n物流管理（本科）\n主修课程：石油及天然气运输概要，新能源开发，管道运输案例分析，中国能源地理\n在校活动：参与新疆阿克苏石油勘探计划，参与西南石油大学西亚能源清洁化项目等\n工作经历\n2014.05-2015.05\n约克逊能源科技有限公司\n销售实习生\n工作描述：\n拥有一定的能源专业相关知识，能够更好地完成公司产品的推广与销售工作；\n在职期间完成能源销售订单50余单，开拓渠道3家，维系稳定客户12家；\n锻炼了销售的商务沟通能力，能够从营销的角度规划销售方案。\n2015.11-2016.04\n金山WPS稻壳儿平台\n原创设计师\n工作描述：\n担任WPS稻壳儿平台原创设计师，完成简历、PPT、表格等多方面的文档创作；\n通过对平台网站的深入研究，对网站运营，单品开发，搜索优化有一定的心得；\n通过这一段工作，对网站运营有一定的心得，对互联网有一定认识，能够有效完成推广。\n技能证书\n语言技能：英语CET6、粤语\n专业技能：熟悉Web、iOS和Android开发，精通数据库、C++及Java\n办公技能：熟练使用Office办公软件、AxureRP、Visio\n自我评价\n工作积极认真，细心负责，熟练运用办公自动化软件，善于在工作中提出问题、发现问题、解决问题，有较\n强的分析能力；勤奋好学，踏实肯干，动手能力强，认真负责，有很强的社会责任感；坚毅不拔，吃苦耐\n劳，喜欢和勇于迎接新挑战。",
+  "lines": [
+    {
+      "text": "RESUM",
+      "score": 0.98931,
+      "box": [
+        [
+          44.0,
+          17.0
+        ],
+        [
+          139.0,
+          17.0
+        ],
+        [
+          139.0,
+          45.0
+        ],
+        [
+          44.0,
+          45.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "库宝",
+      "score": 0.99932,
+      "box": [
+        [
+          65.0,
+          94.0
+        ],
+        [
+          148.0,
+          94.0
+        ],
+        [
+          148.0,
+          133.0
+        ],
+        [
+          65.0,
+          133.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "求职意向：市场销售相关工作岗位",
+      "score": 0.99294,
+      "box": [
+        [
+          39.0,
+          139.0
+        ],
+        [
+          251.0,
+          139.0
+        ],
+        [
+          251.0,
+          157.0
+        ],
+        [
+          39.0,
+          157.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "生日：1989.05.07",
+      "score": 0.98901,
+      "box": [
+        [
+          36.0,
+          169.0
+        ],
+        [
+          190.0,
+          172.0
+        ],
+        [
+          190.0,
+          195.0
+        ],
+        [
+          36.0,
+          192.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "现居：江苏南通市",
+      "score": 0.99855,
+      "box": [
+        [
+          283.0,
+          174.0
+        ],
+        [
+          413.0,
+          174.0
+        ],
+        [
+          413.0,
+          191.0
+        ],
+        [
+          283.0,
+          191.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "电话：88888888888",
+      "score": 0.99553,
+      "box": [
+        [
+          53.0,
+          204.0
+        ],
+        [
+          215.0,
+          207.0
+        ],
+        [
+          215.0,
+          228.0
+        ],
+        [
+          53.0,
+          224.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "?",
+      "score": 0.72945,
+      "box": [
+        [
+          227.0,
+          205.0
+        ],
+        [
+          245.0,
+          205.0
+        ],
+        [
+          245.0,
+          221.0
+        ],
+        [
+          227.0,
+          221.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "邮箱：888@qq.com",
+      "score": 0.99723,
+      "box": [
+        [
+          293.0,
+          205.0
+        ],
+        [
+          434.0,
+          207.0
+        ],
+        [
+          434.0,
+          228.0
+        ],
+        [
+          293.0,
+          225.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "教育背景",
+      "score": 0.99754,
+      "box": [
+        [
+          37.0,
+          260.0
+        ],
+        [
+          155.0,
+          263.0
+        ],
+        [
+          155.0,
+          286.0
+        ],
+        [
+          37.0,
+          283.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "2012.09-2016.6",
+      "score": 0.99574,
+      "box": [
+        [
+          63.0,
+          305.0
+        ],
+        [
+          173.0,
+          305.0
+        ],
+        [
+          173.0,
+          322.0
+        ],
+        [
+          63.0,
+          322.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "西南石油大学",
+      "score": 0.99936,
+      "box": [
+        [
+          316.0,
+          303.0
+        ],
+        [
+          416.0,
+          303.0
+        ],
+        [
+          416.0,
+          323.0
+        ],
+        [
+          316.0,
+          323.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "物流管理（本科）",
+      "score": 0.97616,
+      "box": [
+        [
+          558.0,
+          303.0
+        ],
+        [
+          681.0,
+          303.0
+        ],
+        [
+          681.0,
+          323.0
+        ],
+        [
+          558.0,
+          323.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "主修课程：石油及天然气运输概要，新能源开发，管道运输案例分析，中国能源地理",
+      "score": 0.99677,
+      "box": [
+        [
+          63.0,
+          342.0
+        ],
+        [
+          590.0,
+          342.0
+        ],
+        [
+          590.0,
+          361.0
+        ],
+        [
+          63.0,
+          361.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "在校活动：参与新疆阿克苏石油勘探计划，参与西南石油大学西亚能源清洁化项目等",
+      "score": 0.99756,
+      "box": [
+        [
+          64.0,
+          368.0
+        ],
+        [
+          589.0,
+          368.0
+        ],
+        [
+          589.0,
+          384.0
+        ],
+        [
+          64.0,
+          384.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "工作经历",
+      "score": 0.99197,
+      "box": [
+        [
+          62.0,
+          444.0
+        ],
+        [
+          154.0,
+          444.0
+        ],
+        [
+          154.0,
+          464.0
+        ],
+        [
+          62.0,
+          464.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "2014.05-2015.05",
+      "score": 0.99743,
+      "box": [
+        [
+          63.0,
+          485.0
+        ],
+        [
+          181.0,
+          485.0
+        ],
+        [
+          181.0,
+          502.0
+        ],
+        [
+          63.0,
+          502.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "约克逊能源科技有限公司",
+      "score": 0.99854,
+      "box": [
+        [
+          325.0,
+          485.0
+        ],
+        [
+          503.0,
+          485.0
+        ],
+        [
+          503.0,
+          502.0
+        ],
+        [
+          325.0,
+          502.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "销售实习生",
+      "score": 0.99913,
+      "box": [
+        [
+          622.0,
+          484.0
+        ],
+        [
+          706.0,
+          484.0
+        ],
+        [
+          706.0,
+          504.0
+        ],
+        [
+          622.0,
+          504.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "工作描述：",
+      "score": 0.88268,
+      "box": [
+        [
+          64.0,
+          526.0
+        ],
+        [
+          125.0,
+          526.0
+        ],
+        [
+          125.0,
+          540.0
+        ],
+        [
+          64.0,
+          540.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "拥有一定的能源专业相关知识，能够更好地完成公司产品的推广与销售工作；",
+      "score": 0.99579,
+      "box": [
+        [
+          91.0,
+          549.0
+        ],
+        [
+          565.0,
+          549.0
+        ],
+        [
+          565.0,
+          565.0
+        ],
+        [
+          91.0,
+          565.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "在职期间完成能源销售订单50余单，开拓渠道3家，维系稳定客户12家；",
+      "score": 0.99785,
+      "box": [
+        [
+          92.0,
+          573.0
+        ],
+        [
+          552.0,
+          573.0
+        ],
+        [
+          552.0,
+          589.0
+        ],
+        [
+          92.0,
+          589.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "锻炼了销售的商务沟通能力，能够从营销的角度规划销售方案。",
+      "score": 0.99844,
+      "box": [
+        [
+          92.0,
+          597.0
+        ],
+        [
+          481.0,
+          597.0
+        ],
+        [
+          481.0,
+          614.0
+        ],
+        [
+          92.0,
+          614.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "2015.11-2016.04",
+      "score": 0.9979,
+      "box": [
+        [
+          63.0,
+          645.0
+        ],
+        [
+          176.0,
+          645.0
+        ],
+        [
+          176.0,
+          661.0
+        ],
+        [
+          63.0,
+          661.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "金山WPS稻壳儿平台",
+      "score": 0.99374,
+      "box": [
+        [
+          320.0,
+          644.0
+        ],
+        [
+          470.0,
+          644.0
+        ],
+        [
+          470.0,
+          661.0
+        ],
+        [
+          320.0,
+          661.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "原创设计师",
+      "score": 0.9998,
+      "box": [
+        [
+          607.0,
+          643.0
+        ],
+        [
+          691.0,
+          643.0
+        ],
+        [
+          691.0,
+          663.0
+        ],
+        [
+          607.0,
+          663.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "工作描述：",
+      "score": 0.99356,
+      "box": [
+        [
+          63.0,
+          682.0
+        ],
+        [
+          126.0,
+          682.0
+        ],
+        [
+          126.0,
+          699.0
+        ],
+        [
+          63.0,
+          699.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "担任WPS稻壳儿平台原创设计师，完成简历、PPT、表格等多方面的文档创作；",
+      "score": 0.99683,
+      "box": [
+        [
+          90.0,
+          705.0
+        ],
+        [
+          578.0,
+          705.0
+        ],
+        [
+          578.0,
+          725.0
+        ],
+        [
+          90.0,
+          725.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "通过对平台网站的深入研究，对网站运营，单品开发，搜索优化有一定的心得；",
+      "score": 0.99022,
+      "box": [
+        [
+          91.0,
+          731.0
+        ],
+        [
+          579.0,
+          731.0
+        ],
+        [
+          579.0,
+          747.0
+        ],
+        [
+          91.0,
+          747.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "通过这一段工作，对网站运营有一定的心得，对互联网有一定认识，能够有效完成推广。",
+      "score": 0.99774,
+      "box": [
+        [
+          90.0,
+          754.0
+        ],
+        [
+          638.0,
+          754.0
+        ],
+        [
+          638.0,
+          773.0
+        ],
+        [
+          90.0,
+          773.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "技能证书",
+      "score": 0.99965,
+      "box": [
+        [
+          43.0,
+          823.0
+        ],
+        [
+          155.0,
+          823.0
+        ],
+        [
+          155.0,
+          843.0
+        ],
+        [
+          43.0,
+          843.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "语言技能：英语CET6、粤语",
+      "score": 0.99207,
+      "box": [
+        [
+          63.0,
+          870.0
+        ],
+        [
+          241.0,
+          870.0
+        ],
+        [
+          241.0,
+          887.0
+        ],
+        [
+          63.0,
+          887.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "专业技能：熟悉Web、iOS和Android开发，精通数据库、C++及Java",
+      "score": 0.9961,
+      "box": [
+        [
+          62.0,
+          891.0
+        ],
+        [
+          497.0,
+          894.0
+        ],
+        [
+          497.0,
+          914.0
+        ],
+        [
+          62.0,
+          912.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "办公技能：熟练使用Office办公软件、AxureRP、Visio",
+      "score": 0.99444,
+      "box": [
+        [
+          63.0,
+          919.0
+        ],
+        [
+          405.0,
+          919.0
+        ],
+        [
+          405.0,
+          936.0
+        ],
+        [
+          63.0,
+          936.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "自我评价",
+      "score": 0.99869,
+      "box": [
+        [
+          66.0,
+          984.0
+        ],
+        [
+          154.0,
+          984.0
+        ],
+        [
+          154.0,
+          1005.0
+        ],
+        [
+          66.0,
+          1005.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "工作积极认真，细心负责，熟练运用办公自动化软件，善于在工作中提出问题、发现问题、解决问题，有较",
+      "score": 0.99655,
+      "box": [
+        [
+          63.0,
+          1025.0
+        ],
+        [
+          731.0,
+          1025.0
+        ],
+        [
+          731.0,
+          1044.0
+        ],
+        [
+          63.0,
+          1044.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "强的分析能力；勤奋好学，踏实肯干，动手能力强，认真负责，有很强的社会责任感；坚毅不拔，吃苦耐",
+      "score": 0.98018,
+      "box": [
+        [
+          62.0,
+          1049.0
+        ],
+        [
+          716.0,
+          1049.0
+        ],
+        [
+          716.0,
+          1068.0
+        ],
+        [
+          62.0,
+          1068.0
+        ]
+      ],
+      "words": null
+    },
+    {
+      "text": "劳，喜欢和勇于迎接新挑战。",
+      "score": 0.99803,
+      "box": [
+        [
+          62.0,
+          1073.0
+        ],
+        [
+          241.0,
+          1074.0
+        ],
+        [
+          241.0,
+          1092.0
+        ],
+        [
+          62.0,
+          1091.0
+        ]
+      ],
+      "words": null
+    }
+  ],
+  "elapse": 8.125170299783349,
+  "elapse_list": [
+    0.8379971999675035,
+    0.07099979929625988,
+    7.216173300519586
+  ],
+  "line_count": 37,
+  "visualization": {
+    "mime_type": "image/svg+xml",
+    "data": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"751\" height=\"1112\" viewBox=\"0 0 751 1112\">\n<rect width=\"100%\" height=\"100%\" fill=\"#ffffff\"/>\n<polygon points=\"44,17 139,17 139,45 44,45\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"44\" y=\"13\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">1. RESUM (0.99)</text>\n<polygon points=\"65,94 148,94 148,133 65,133\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"65\" y=\"90\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">2. 库宝 (1.00)</text>\n<polygon points=\"39,139 251,139 251,157 39,157\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"39\" y=\"135\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">3. 求职意向：市场销售相关工作岗位 (0.99)</text>\n<polygon points=\"36,169 190,172 190,195 36,192\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"36\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">4. 生日：1989.05.07 (0.99)</text>\n<polygon points=\"283,174 413,174 413,191 283,191\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"283\" y=\"170\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">5. 现居：江苏南通市 (1.00)</text>\n<polygon points=\"53,204 215,207 215,228 53,224\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"53\" y=\"200\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">6. 电话：88888888888 (1.00)</text>\n<polygon points=\"227,205 245,205 245,221 227,221\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"227\" y=\"201\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">7. ? (0.73)</text>\n<polygon points=\"293,205 434,207 434,228 293,225\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"293\" y=\"201\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">8. 邮箱：888@qq.com (1.00)</text>\n<polygon points=\"37,260 155,263 155,286 37,283\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"37\" y=\"256\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">9. 教育背景 (1.00)</text>\n<polygon points=\"63,305 173,305 173,322 63,322\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"63\" y=\"301\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">10. 2012.09-2016.6 (1.00)</text>\n<polygon points=\"316,303 416,303 416,323 316,323\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"316\" y=\"299\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">11. 西南石油大学 (1.00)</text>\n<polygon points=\"558,303 681,303 681,323 558,323\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"558\" y=\"299\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">12. 物流管理（本科） (0.98)</text>\n<polygon points=\"63,342 590,342 590,361 63,361\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"63\" y=\"338\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">13. 主修课程：石油及天然气运输概要，新能源开发，管道运输案例分析，中国能源地理 (1.00)</text>\n<polygon points=\"64,368 589,368 589,384 64,384\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"64\" y=\"364\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">14. 在校活动：参与新疆阿克苏石油勘探计划，参与西南石油大学西亚能源清洁化项目等 (1.00)</text>\n<polygon points=\"62,444 154,444 154,464 62,464\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"62\" y=\"440\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">15. 工作经历 (0.99)</text>\n<polygon points=\"63,485 181,485 181,502 63,502\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"63\" y=\"481\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">16. 2014.05-2015.05 (1.00)</text>\n<polygon points=\"325,485 503,485 503,502 325,502\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"325\" y=\"481\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">17. 约克逊能源科技有限公司 (1.00)</text>\n<polygon points=\"622,484 706,484 706,504 622,504\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"622\" y=\"480\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">18. 销售实习生 (1.00)</text>\n<polygon points=\"64,526 125,526 125,540 64,540\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"64\" y=\"522\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">19. 工作描述： (0.88)</text>\n<polygon points=\"91,549 565,549 565,565 91,565\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"91\" y=\"545\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">20. 拥有一定的能源专业相关知识，能够更好地完成公司产品的推广与销售工作； (1.00)</text>\n<polygon points=\"92,573 552,573 552,589 92,589\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"92\" y=\"569\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">21. 在职期间完成能源销售订单50余单，开拓渠道3家，维系稳定客户12家； (1.00)</text>\n<polygon points=\"92,597 481,597 481,614 92,614\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"92\" y=\"593\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">22. 锻炼了销售的商务沟通能力，能够从营销的角度规划销售方案。 (1.00)</text>\n<polygon points=\"63,645 176,645 176,661 63,661\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"63\" y=\"641\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">23. 2015.11-2016.04 (1.00)</text>\n<polygon points=\"320,644 470,644 470,661 320,661\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"320\" y=\"640\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">24. 金山WPS稻壳儿平台 (0.99)</text>\n<polygon points=\"607,643 691,643 691,663 607,663\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"607\" y=\"639\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">25. 原创设计师 (1.00)</text>\n<polygon points=\"63,682 126,682 126,699 63,699\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"63\" y=\"678\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">26. 工作描述： (0.99)</text>\n<polygon points=\"90,705 578,705 578,725 90,725\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"90\" y=\"701\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">27. 担任WPS稻壳儿平台原创设计师，完成简历、PPT、表格等多方面的文档创作； (1.00)</text>\n<polygon points=\"91,731 579,731 579,747 91,747\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"91\" y=\"727\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">28. 通过对平台网站的深入研究，对网站运营，单品开发，搜索优化有一定的心得； (0.99)</text>\n<polygon points=\"90,754 638,754 638,773 90,773\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"90\" y=\"750\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">29. 通过这一段工作，对网站运营有一定的心得，对互联网有一定认识，能够有效完成推广。 (1.00)</text>\n<polygon points=\"43,823 155,823 155,843 43,843\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"43\" y=\"819\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">30. 技能证书 (1.00)</text>\n<polygon points=\"63,870 241,870 241,887 63,887\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"63\" y=\"866\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">31. 语言技能：英语CET6、粤语 (0.99)</text>\n<polygon points=\"62,891 497,894 497,914 62,912\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"62\" y=\"887\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">32. 专业技能：熟悉Web、iOS和Android开发，精通数据库、C++及Java (1.00)</text>\n<polygon points=\"63,919 405,919 405,936 63,936\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"63\" y=\"915\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">33. 办公技能：熟练使用Office办公软件、AxureRP、Visio (0.99)</text>\n<polygon points=\"66,984 154,984 154,1005 66,1005\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"66\" y=\"980\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">34. 自我评价 (1.00)</text>\n<polygon points=\"63,1025 731,1025 731,1044 63,1044\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"63\" y=\"1021\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">35. 工作积极认真，细心负责，熟练运用办公自动化软件，善于在工作中提出问题、发现问题、解决问题，有较 (1.00)</text>\n<polygon points=\"62,1049 716,1049 716,1068 62,1068\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"62\" y=\"1045\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">36. 强的分析能力；勤奋好学，踏实肯干，动手能力强，认真负责，有很强的社会责任感；坚毅不拔，吃苦耐 (0.98)</text>\n<polygon points=\"62,1073 241,1074 241,1092 62,1091\" fill=\"none\" stroke=\"#ff3b30\" stroke-width=\"3\"/>\n<text x=\"62\" y=\"1069\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#111827\">37. 劳，喜欢和勇于迎接新挑战。 (1.00)</text>\n</svg>",
+    "width": 751,
+    "height": 1112
+  }
+}
